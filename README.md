@@ -1,2 +1,2 @@
-# app-dev
-my first repositor
+- Elite
+- about an student who live in luxurious life and they got involved in a crime
